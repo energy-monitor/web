@@ -66,7 +66,7 @@
             fill: var(--gen-vis-annotation-color, #555);
         }
     }
-    :is(.vis-legend-title, .vis-form-element-title, .vis-facet-title, .vis-facet-row-title) {
+    :is(.vis-legend-title, .vis-control-title, .vis-facet-title, .vis-facet-row-title) {
         font-weight: bold;
     }
 }
@@ -150,12 +150,12 @@
         // when it is drawn, a chart drawn before has its height
         --gen-vis-loading-height: 390px;
 
-        .vis-form-elements {
+        .vis-controls {
             margin-top: -2px;
             margin-bottom: 4px;
-            // closer to the subtitle, charts without form elements keep
+            // closer to the subtitle, charts without controls keep
             // the space between the subtitle and the legends
-            &:has(.vis-form-element) {
+            &:has(.vis-control) {
                 margin-top: -7px;
             }
         }
