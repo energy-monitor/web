@@ -33,7 +33,7 @@
     ],
     "filter": {"indicator": "@globals.indicator"},
     "dims": {
-        "x": {"format": "%Y", "tickSpacing": 71, "axis": {"rotate": 0}},
+        "x": {"format": "%Y", "tickSpacing": 71, "axis": {"rotate": 0, "labels": {"between": false}}},
         "y": {
             "column": "=match(@values, {anomaly: 'value.anomaly'})",
             "zero": false,

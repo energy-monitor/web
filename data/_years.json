@@ -6,7 +6,7 @@
             "column": "date20",
             "pad": 0,
             "tickSpacing": 59,
-            "axis": {"format": "%b"},
+            "axis": {"format": "%b", "labels": {"between": true}},
             "hover": {"format": "%e. %b"}
         },
         "y": {
