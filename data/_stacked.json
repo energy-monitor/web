@@ -2,7 +2,10 @@
     "parent": "_timeline.json",
     "height": "=steps(@totalWidth, {0: 220, 550: 260, 600: 300})",
     "margins": {"top": 15, "bottom": 45},
-    "dims": {"type": {"legend": {"symbol": "rect"}}},
+    "dims": {
+        "x": {"axis": {"labels": {"between": false}}},
+        "type": {"legend": {"symbol": "rect"}}
+    },
     "marks": [
         {
             "type": "bar",

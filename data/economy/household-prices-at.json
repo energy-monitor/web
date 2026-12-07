@@ -22,7 +22,7 @@
             "format": "%Y",
             "interval": "half",
             "hover": {"format": "%K. Halbjahr %Y"},
-            "axis": {"at": 0}
+            "axis": {"at": null, "rotate": 0, "labels": {"between": true}, "tickMarks": {}}
         },
         "y": {
             "domain": "=match(@product, {gas: literal([0, null])}, literal([null, null]))",
