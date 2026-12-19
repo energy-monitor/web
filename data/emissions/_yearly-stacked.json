@@ -1,5 +1,5 @@
 {
-    "parent": "../_share-switch.json",
+    "parent": ["../_share-switch.json", "../_share-labels.json"],
     "source": "Quelle: Umweltbundesamt - Treibhausgasinventur (Submission 2026 an die UNFCCC)",
     "height": "=steps(@totalWidth, {0: 220, 550: 260, 600: 300})",
     "margins": {"top": 15},
@@ -22,6 +22,7 @@
     },
     "marks": {
         "type": "bar",
+        "id": "bars",
         "by": "type",
         "stack": true,
         "opacity": 0.9,

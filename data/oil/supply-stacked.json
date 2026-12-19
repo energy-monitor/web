@@ -1,5 +1,5 @@
 {
-    "parent": ["../_stacked.json", "../_share-switch.json"],
+    "parent": ["../_stacked.json", "../_share-switch.json", "../_share-labels.json"],
     "data": "supply-stacked.parquet",
     "title": "Absatz von Mineralöl",
     "subtitle": "monatlich, nach Produkten, in tausend Tonnen bzw. Anteile",

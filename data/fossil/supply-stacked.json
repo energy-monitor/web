@@ -1,5 +1,5 @@
 {
-    "parent": ["../_stacked.json", "_unit-switch.json"],
+    "parent": ["../_stacked.json", "_unit-switch.json", "../_share-labels.json"],
     "data": "supply-stacked.parquet",
     "title": "Absatz von fossilen Energieträgern",
     "subtitle": "monatlich, nach Energiegehalt in TWh bzw. Emissionen in Mt CO₂, oder Anteile",
@@ -32,5 +32,6 @@
                 "gas": {"color": "#C3423F", "name": "Erdgas"}
             }
         }
-    }
+    },
+    "marks": [{"id": "bands", "filter": "@share == '.share'"}, {"id": "names", "filter": "@share == '.share'"}]
 }

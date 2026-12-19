@@ -2,7 +2,7 @@
     "parent": "../_europe-map.json",
     "data": "fuel-prices-map.parquet",
     "title": "Spritpreise in Europa",
-    "subtitle": "Preise vom 26.10.2026, inkl. Steuern, in €/Liter",
+    "subtitle": "Preise vom 30.11.2026, inkl. Steuern, in €/Liter",
     "source": "Quelle: EC Weekly Oil Bulletin",
     "locale": {"base": "de", "number": {"currency": ["", " €/l"]}},
     "globals": {"type": "euroSuper95"},
