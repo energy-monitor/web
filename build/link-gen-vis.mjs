@@ -2,8 +2,8 @@
 // npm package (without saving it, `npm run unlink-gen-vis` goes back).
 // The checkout is GEN_VIS_DIR if set, otherwise the first of ../../gen-vis
 // (energy-monitor next to gen-vis) and ../../petres/gen-vis (the layout of
-// /workspace/<owner>/<repo>) that exists. It has to be built (`npm run build
-// && npm run lib` in gen-vis): the files that its package.json exports for the
+// /workspace/<owner>/<repo>) that exists. It has to be built (`npm run lib` in
+// gen-vis 6, `npm run build && npm run lib` before): the files that its package.json exports for the
 // entry points used here have to exist (4.x and 5.0 lay out dist-lib/
 // differently, so the paths come from the checkout, not from here).
 import { existsSync, readFileSync } from 'fs';
@@ -32,7 +32,7 @@ const target = e => typeof e == 'string' ? e : e && (e.import ?? e.default);
 const files = pkg.exports ? used.map(u => target(pkg.exports[u])).filter(Boolean) : [pkg.main ?? 'index.js'];
 const missing = files.filter(f => !existsSync(path.join(dir, f)));
 if (missing.length) {
-    console.error(`link-gen-vis: ${dir} is not built (${missing.join(', ')} missing), run \`npm run build && npm run lib\` there`);
+    console.error(`link-gen-vis: ${dir} is not built (${missing.join(', ')} missing), run \`npm run lib\` there (before gen-vis 6 \`npm run build && npm run lib\`)`);
     process.exit(1);
 }
 const { version } = pkg;

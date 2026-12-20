@@ -1,5 +1,5 @@
 {
-    "$schema": "https://unpkg.com/@preschen/gen-vis@5/schema.json",
+    "$schema": "https://unpkg.com/@preschen/gen-vis@6/schema.json",
     "parent": ["_sources.json", "../_share-switch.json"],
     "data": "generation-hourly-seasons.parquet",
     "subtitle": "=match(@values, {share: '{period} nach Jahreszeit, die Anteile der Quellen an der Produktion, der Verbrauch im Verhältnis zur Produktion'}, '{period} nach Jahreszeit, die Produktion nach Quellen, mittlere Leistung in GW')",
@@ -95,7 +95,8 @@
                 "spring": {"name": "Frühling (Mär–Mai)"},
                 "summer": {"name": "Sommer (Jun–Aug)"},
                 "autumn": {"name": "Herbst (Sep–Nov)"}
-            }
+            },
+            "legend": false
         }
     },
     "marks": [

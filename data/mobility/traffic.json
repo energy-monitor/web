@@ -8,7 +8,7 @@
     "height": "=steps(@totalWidth, {0: 220, 550: 250, 600: 280})",
     "margins": {"bottom": 45},
     "dims": {
-        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}},
+        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}, "legend": false},
         "vehicle": {
             "column": "vehicle",
             "legend": {},

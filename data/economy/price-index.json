@@ -69,7 +69,7 @@
             "select": {"max": "x"},
             "x": "@x:scaled:max",
             "dx": 6,
-            "dodge": 14,
+            "spread": 14,
             "halo": true,
             "text": "@name",
             "font-size": 12,

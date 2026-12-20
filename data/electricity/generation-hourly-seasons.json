@@ -21,7 +21,7 @@
         "type": "text",
         "x": 12,
         "text": "Mittag",
-        "above": true,
+        "layer": "above",
         "props": {
             "dy": 4,
             "text-anchor": "middle",

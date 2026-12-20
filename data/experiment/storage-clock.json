@@ -17,7 +17,7 @@
             "grid": true,
             "axis": {
                 "labels": {"curved": "between"},
-                "domain": {"props": {"stroke": "var(--gen-vis-grid-color)", "stroke-width": 0.75}},
+                "line": {"props": {"stroke": "var(--gen-vis-grid-color)", "stroke-width": 0.75}},
                 "tickMarks": {"props": {"stroke": "var(--gen-vis-grid-color)", "stroke-width": 0.75}}
             }
         },
@@ -31,7 +31,7 @@
                 "angle": 0,
                 "format": ",.0f",
                 "labels": {"props": {"fill": "#777", "font-size": 10}},
-                "domain": {"props": {"stroke": "none"}}
+                "line": {"props": {"stroke": "none"}}
             },
             "hover": {"format": ",.1f"},
             "range": ["@radius * 0.12", "@radius"]

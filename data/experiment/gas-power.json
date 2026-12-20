@@ -105,7 +105,7 @@
             "by": "year",
             "select": "first",
             "halo": true,
-            "dodge": 12,
+            "spread": 12,
             "dx": -6,
             "dy": -6,
             "text-anchor": "end",

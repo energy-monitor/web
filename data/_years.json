@@ -1,5 +1,5 @@
 {
-    "$schema": "https://unpkg.com/@preschen/gen-vis@5/schema.json",
+    "$schema": "https://unpkg.com/@preschen/gen-vis@6/schema.json",
     "height": "=steps(@totalWidth, {0: 220, 550: 250, 600: 280})",
     "dims": {
         "x": {
