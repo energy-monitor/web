@@ -5,8 +5,7 @@
     "subtitle": "=match(@values, {share: '{period} nach Jahreszeit, die Anteile der Quellen an der Produktion, der Verbrauch im Verhältnis zur Produktion'}, '{period} nach Jahreszeit, die Produktion nach Quellen, mittlere Leistung in GW')",
     "locale": {"base": "de", "number": {"currency": ["", " Uhr"]}},
     "highlight": {"transition": 120},
-    "globals": {"period": "2025"},
-    "controls": [{"type": "radio", "global": "period", "name": "Jahr", "values": {"column": "period"}}],
+    "controls": [{"type": "radio", "global": "period", "name": "Jahr", "values": {"column": "period", "default": "period.default"}}],
     "filter": {"period": "@globals.period"},
     "dims": {
         "period": "period",
