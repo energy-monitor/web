@@ -12,7 +12,8 @@
             "categories": {
                 "tonnes": {"name": "Gütermenge (Mio. t)"},
                 "tkm": {"name": "Verkehrsleistung (Mrd. tkm)"}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": [

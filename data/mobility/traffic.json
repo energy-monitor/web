@@ -8,7 +8,7 @@
     "height": "=steps(@totalWidth, {0: 220, 550: 250, 600: 280})",
     "margins": {"bottom": 45},
     "dims": {
-        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}, "legend": false},
+        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}, "legend": false, "fromData": false},
         "vehicle": {
             "column": "vehicle",
             "legend": {},
@@ -16,7 +16,8 @@
                 "all": {"name": "Gesamt", "color": "#444444"},
                 "light": {"name": "Leicht (bis 3,5 t)", "color": "#4A96D4"},
                 "heavy": {"name": "Schwer (über 3,5 t)", "color": "#C3423F"}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": {

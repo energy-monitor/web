@@ -16,7 +16,8 @@
                 "petrol": {"color": "#F2A03D", "name": "Benzin"},
                 "diesel": {"color": "#6F625A", "name": "Diesel"},
                 "other": {"color": "#DDDDDD", "name": "Sonstige"}
-            }
+            },
+            "fromData": false
         }
     }
 }

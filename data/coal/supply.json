@@ -12,7 +12,8 @@
                 "stein": {"name": "Steinkohle"},
                 "braun": {"name": "Braunkohle", "visible": false},
                 "koks": {"name": "Koks", "visible": false}
-            }
+            },
+            "fromData": false
         }
     }
 }

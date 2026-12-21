@@ -29,7 +29,8 @@
                 "diesel": {"name": "Diesel"},
                 "other": {"name": "Sonstige", "visible": false},
                 "total": {"name": "Gesamt", "visible": false}
-            }
+            },
+            "fromData": false
         }
     }
 }

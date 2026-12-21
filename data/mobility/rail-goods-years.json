@@ -17,7 +17,8 @@
             "categories": {
                 "tonnes": {"name": "Gütermenge (Mio. t)"},
                 "tkm": {"name": "Verkehrsleistung (Mrd. tkm)"}
-            }
+            },
+            "fromData": false
         }
     },
     "facets": {"cols": "=steps(@totalWidth, {0: 1, 550: 2})"}

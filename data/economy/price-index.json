@@ -47,7 +47,8 @@
                     "stroke-dasharray": "6, 3",
                     "visible": false
                 }
-            }
+            },
+            "fromData": false
         }
     },
     "marks": [

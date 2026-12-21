@@ -13,7 +13,8 @@
                 "oil": {"name": "Mineralöl"},
                 "coal": {"name": "Kohle"},
                 "gas": {"name": "Erdgas"}
-            }
+            },
+            "fromData": false
         }
     }
 }

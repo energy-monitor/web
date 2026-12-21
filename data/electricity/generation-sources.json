@@ -10,7 +10,8 @@
                 "Gas": {"name": "Erdgas"},
                 "Coal": {"name": "Kohle"},
                 "others": {"name": "Andere"}
-            }
+            },
+            "fromData": false
         }
     }
 }

@@ -26,7 +26,8 @@
             "categories": {
                 "passengers": {"name": "Fahrgäste (Mio.)"},
                 "pkm": {"name": "Verkehrsleistung (Mrd. Pkm)"}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": {

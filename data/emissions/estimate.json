@@ -14,7 +14,8 @@
             "categories": {
                 "estimate": {"name": "Schätzung", "color": "#C3423F"},
                 "inventory": {"name": "Inventur", "color": "#444444"}
-            }
+            },
+            "fromData": false
         },
         "facet": {
             "column": "facet",
@@ -23,7 +24,8 @@
                 "oil": {"name": "Mineralöl"},
                 "gas": {"name": "Erdgas"},
                 "coal": {"name": "Kohle"}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": [

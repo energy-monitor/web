@@ -4,5 +4,5 @@
     "title": "Absatz von Erdgas",
     "subtitle": "monatlich, in Millionen Kubikmetern",
     "source": "Quelle: eurostat - nrg_cb_gasm",
-    "dims": {"type": {"column": "product", "categories": {"total": {"color": "#C3423F", "name": "Erdgas"}}}}
+    "dims": {"type": {"column": "product", "categories": {"total": {"color": "#C3423F", "name": "Erdgas"}}, "fromData": false}}
 }

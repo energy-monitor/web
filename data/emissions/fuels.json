@@ -12,7 +12,8 @@
                 "coal": {"color": "#8B4513", "name": "Kohle"},
                 "waste": {"color": "#9A9A9A", "name": "Abfall (fossil)"},
                 "gas": {"color": "#C3423F", "name": "Erdgas"}
-            }
+            },
+            "fromData": false
         }
     }
 }

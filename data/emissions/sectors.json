@@ -14,7 +14,8 @@
                 "services": {"color": "#F7E59B", "name": "Dienstleistungen"},
                 "agriculture": {"color": "#3FA45B", "name": "Land- und Forstwirtschaft"},
                 "other": {"color": "#CCCCCC", "name": "Sonstige (Militär)"}
-            }
+            },
+            "fromData": false
         }
     }
 }

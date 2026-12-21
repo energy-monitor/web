@@ -96,7 +96,8 @@
                 "summer": {"name": "Sommer (Jun–Aug)"},
                 "autumn": {"name": "Herbst (Sep–Nov)"}
             },
-            "legend": false
+            "legend": false,
+            "fromData": false
         }
     },
     "marks": [

@@ -13,7 +13,8 @@
                 "diesel": {"name": "Diesel"},
                 "heating": {"name": "Heizöl", "visible": false},
                 "kerosin": {"name": "Kerosin", "visible": false}
-            }
+            },
+            "fromData": false
         }
     }
 }

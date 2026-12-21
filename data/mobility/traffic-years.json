@@ -14,14 +14,15 @@
     "height": 220,
     "globals": {"shareScale": ["x", "y"]},
     "dims": {
-        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}},
+        "road": {"column": "road", "categories": {"total": {"name": "Österreich"}}, "fromData": false},
         "facet": {
             "column": "vehicle",
             "categories": {
                 "all": {"name": "Gesamt"},
                 "heavy": {"name": "Schwer (über 3,5 t)"},
                 "light": {"name": "Leicht (bis 3,5 t)", "visible": false}
-            }
+            },
+            "fromData": false
         }
     },
     "facets": {"cols": "=steps(@totalWidth, {0: 1, 550: 2})"}

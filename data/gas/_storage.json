@@ -11,7 +11,8 @@
                 "stock": {"name": "Speicherstand, täglich"},
                 "flow": {"name": "Veränderung, 7-Tages Differenz"}
             },
-            "legend": false
+            "legend": false,
+            "fromData": false
         }
     },
     "facets": {"cols": "=steps(@totalWidth, {0: 1, 850: 2})"}

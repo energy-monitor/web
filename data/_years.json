@@ -1,5 +1,6 @@
 {
     "$schema": "https://unpkg.com/@preschen/gen-vis@6/schema.json",
+    "locale": "de",
     "height": "=steps(@totalWidth, {0: 220, 550: 250, 600: 280})",
     "dims": {
         "x": {
@@ -31,7 +32,8 @@
                 "2024": {"color": "#f3d039", "opacity": 0.6},
                 "2025": {"color": "#cf8e02", "opacity": 0.7},
                 "2026": {"color": "#c3423f", "opacity": 1}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": {

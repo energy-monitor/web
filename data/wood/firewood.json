@@ -10,7 +10,8 @@
             "categories": {
                 "hard": {"name": "Hartholz"},
                 "soft": {"name": "Weichholz", "stroke-dasharray": "4, 2"}
-            }
+            },
+            "fromData": false
         }
     }
 }

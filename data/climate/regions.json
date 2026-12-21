@@ -57,7 +57,8 @@
                 "8": {"name": "Vorarlberg", "color": "#9A6324"},
                 "9": {"name": "Wien", "color": "#808000"},
                 "AT": {"name": "Österreich", "color": "#000000", "stroke-width": 2.5}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": {

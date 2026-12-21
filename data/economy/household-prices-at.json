@@ -38,7 +38,8 @@
                 "levies": {"name": "Steuern und Abgaben", "color": "#F58518"},
                 "vat": {"name": "Mehrwertsteuer", "color": "#BAB0AC"},
                 "total": {"name": "Gesamt", "color": "#222"}
-            }
+            },
+            "fromData": false
         }
     },
     "marks": [

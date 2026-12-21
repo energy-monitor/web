@@ -52,7 +52,8 @@
                 "CY": {"name": "Zypern"},
                 "AT": {"name": "Österreich", "visible": true}
             },
-            "legend": {"symbol": null}
+            "legend": {"symbol": null},
+            "fromData": false
         }
     },
     "marks": {"highlight": {"stroke-width": 2.5}}
