@@ -53,7 +53,14 @@
             "highlight": {"mode": "row", "opacity": 1}
         },
         {"type": "line", "by": "type", "filter": "@type == 'total'", "stroke-width": 1.5},
-        {"type": "point", "by": "type", "filter": "@type == 'total'", "r": 2.5}
-    ],
-    "annotations": "=match(@product, {gas: literal([])}, literal([{type: 'line', y: -5, props: {stroke: 'var(--gen-vis-grid-color)', 'stroke-width': 1}}]))"
+        {"type": "point", "by": "type", "filter": "@type == 'total'", "r": 2.5},
+        {
+            "type": "rule",
+            "y": -5,
+            "layer": "below",
+            "stroke": "var(--gen-vis-grid-color)",
+            "stroke-width": 1,
+            "filter": "=@product != 'gas'"
+        }
+    ]
 }

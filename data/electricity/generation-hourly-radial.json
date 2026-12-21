@@ -28,6 +28,5 @@
             }
         }
     },
-    "marks": [{"id": "areas", "curve": "catmullRomClosed"}, {"id": "lines", "curve": "catmullRomClosed"}],
-    "annotations": {"type": "line", "y": 0, "layer": "above"}
+    "marks": [{"id": "areas", "curve": "catmullRomClosed"}, {"id": "lines", "curve": "catmullRomClosed"}, {"type": "rule", "id": "rule", "y": 0, "layer": "above", "stroke": "var(--gen-vis-line-color, #9AA0A8)"}]
 }
