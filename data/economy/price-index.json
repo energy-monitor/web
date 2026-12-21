@@ -75,7 +75,7 @@
             "text": "@name",
             "font-size": 12,
             "font-weight": "bold",
-            "dominant-baseline": "central",
+            "props": {"dominant-baseline": "central"},
             "highlight": {"opacity": 1},
             "others": {"opacity": 0.35}
         }

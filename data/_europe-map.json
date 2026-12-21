@@ -86,7 +86,7 @@
             "font-weight": "bold",
             "fill": "#222",
             "stroke-opacity": 0.8,
-            "pointer-events": "none"
+            "props": {"pointer-events": "none"}
         }
     ],
     "geo": {

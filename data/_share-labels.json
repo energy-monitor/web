@@ -11,7 +11,7 @@
             "filter": "@values == 'share'",
             "fill": "none",
             "stroke": "none",
-            "pointer-events": "none"
+            "props": {"pointer-events": "none"}
         },
         {
             "type": "text",
@@ -25,7 +25,7 @@
             "fill": "#222",
             "font-size": 11,
             "font-weight": "bold",
-            "pointer-events": "none",
+            "props": {"pointer-events": "none"},
             "highlight": {"opacity": 1},
             "others": {"opacity": 0.3}
         }
