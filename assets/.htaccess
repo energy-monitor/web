@@ -1,5 +1,10 @@
 RewriteEngine on
 
+# the .ht files are not served (the server's own config does not deny them),
+# mod_rewrite as the rules below, so it needs no other override; not all dot
+# files, /.well-known/ is the one of the certificates
+RewriteRule (^|/)\.ht - [F]
+
 # one host for the search engines, energy.wifo.ac.at is the same page, e.g. in
 # embedded /single/ urls, the url of the pages is in build/pages.js
 RewriteCond %{HTTP_HOST} ^energy\.wifo\.ac\.at$ [NC]
@@ -13,6 +18,12 @@ RewriteRule ^((collection|analysis)/[^/]+|include)$ $1.html [L]
 
 # the embedded charts, the app shows the chart of the url
 RewriteRule ^single/ single.html [L]
+# with MultiViews (on at energie.wifo.ac.at) the server has made /single/<id>
+# single.html with the path /<id> before the rule above, which then changes
+# nothing; the path is allowed for this file only, else it is a 404
+<Files "single.html">
+    AcceptPathInfo On
+</Files>
 
 # all other urls are a 404, e.g. former ones as /gas, its page is the app, which
 # redirects to the start page, also for missing data, bundles and assets, e.g.
