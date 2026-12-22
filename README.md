@@ -23,6 +23,8 @@ To try changes of gen-vis, `npm run link-gen-vis` links a local checkout: `GEN_V
 
 The build (`npm run build`) also writes an html file for each page, e.g. `collection/gas.html` for `/collection/gas`. Each file has the page's title, description, canonical url, and its text and chart titles for search engines, plus `sitemap.xml` and `robots.txt`, see `build/pages.js` and `assets/.htaccess`.
 
+`build/shots.cjs` takes a screenshot of every chart from the dev server and compares two sets of them, e.g. before and after a new version of gen-vis.
+
 `npm run deploy` checks, builds and copies `dist/` to the server (`npm run upload`, rsync with `--delete`). Files only on the server are deleted, except `google*.html`: the verification of Google's webmaster tools is not in the repository and stays on the server as it is.
 
 ## Data
