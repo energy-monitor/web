@@ -18,6 +18,7 @@
         },
         "y": {
             "ticks": 3,
+            "scale": {"type": "radial"},
             "range": ["@radius * 0.22", "@radius"],
             "axis": {
                 "angle": 90,
