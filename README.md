@@ -35,7 +35,7 @@ The charts are [gen-vis](https://github.com/petres/gen-vis) definitions in `data
 - Names are `<measure>[-<form>]`: without a form the chart compares the years (one line per year), otherwise `-stacked` (monthly stacked bars), `-map` (europe map), `-hourly` (daily profile) or `-countries`.
 - The data has the name of its definition and is next to it, e.g. `gas/price.json` with `gas/price.parquet` and `gas/price.csv`.
 - Files starting with `_` are parents, not charts. The ones in `data/` are combined as mixins, e.g. `"parent": ["../_years.json", "../_facets.json", "../_scale-switch.json"]`:
-  - `_years.json`: one line per year, x is the day of the year, y the column `value`
+  - `_years.json`: one line per year, x is the day of the year (the column `date` aligned to one year by the transform `align`), y the column `value`, the colors by the rank of the year (`ranks`), the newest one of the data is red; the years are the ones of the data
   - `_years-cum.json`: `_years` with the facets rolling mean and cumulated
   - `_timeline.json`: x is the column `date` with monthly ticks, y the column `value`
   - `_stacked.json`: `_timeline` as monthly stacked bars, the stacks are the dim `type`

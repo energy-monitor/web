@@ -2,9 +2,10 @@
     "$schema": "https://unpkg.com/@preschen/gen-vis@6/schema.json",
     "locale": "de",
     "height": "=steps(@totalWidth, {0: 220, 550: 250, 600: 280})",
+    "transform": [{"type": "align", "column": "date", "as": "day"}],
     "dims": {
         "x": {
-            "column": "date20",
+            "column": "day",
             "pad": 0,
             "tickSpacing": 59,
             "axis": {"format": "%b", "labels": {"between": true}},
@@ -22,18 +23,17 @@
         "year": {
             "column": "year",
             "legend": {},
-            "common": {"opacity": 0.6},
-            "categories": {
-                "2019": {"color": "#BBBBBB", "opacity": 0.2},
-                "2020": {"color": "#AAAAAA", "opacity": 0.2},
-                "2021": {"color": "#cf90f0", "opacity": 0.2},
-                "2022": {"color": "#86cae7", "opacity": 0.2},
-                "2023": {"color": "#b5c969", "opacity": 0.5},
-                "2024": {"color": "#f3d039", "opacity": 0.6},
-                "2025": {"color": "#cf8e02", "opacity": 0.7},
-                "2026": {"color": "#c3423f", "opacity": 1}
-            },
-            "fromData": false
+            "order": "descending",
+            "ranks": [
+                {"color": "#c3423f", "opacity": 1},
+                {"color": "#cf8e02", "opacity": 0.7},
+                {"color": "#f3d039", "opacity": 0.6},
+                {"color": "#b5c969", "opacity": 0.5},
+                {"color": "#86cae7", "opacity": 0.2},
+                {"color": "#cf90f0", "opacity": 0.2},
+                {"color": "#AAAAAA", "opacity": 0.2},
+                {"color": "#BBBBBB", "opacity": 0.2}
+            ]
         }
     },
     "marks": {

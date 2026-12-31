@@ -3,7 +3,7 @@
     "height": 220,
     "dims": {
         "y": {"axis": {"format": ",.0f"}, "hover": {"format": ",.2f"}},
-        "year": {"categories": {"avg14-18": {"color": "#444", "name": "Ø '14 - '18"}}},
+        "year": {"categories": {"avg14-18": {"color": "#444", "opacity": 0.6, "name": "Ø '14 - '18"}}},
         "facet": {"column": "product"}
     },
     "facets": {"cols": "=steps(@totalWidth, {0: 1, 550: 2})"}

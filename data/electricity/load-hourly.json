@@ -4,6 +4,7 @@
     "title": "Stromverbrauch im Tagesverlauf",
     "subtitle": "laufendes Jahr nicht um saisonale Effekte bereinigt, in GW",
     "source": "Quelle: ENTSO-E - Actual Total Load 6.1.A",
+    "transform": [],
     "dims": {
         "x": {
             "column": "hour",
